@@ -49,3 +49,10 @@ function checkIfEmpty(element) {
   }
 }
 ```
+
+Zie hier het eindresultaat:
+
+![image](https://github.com/itsValyria/fix-the-flow-wireflow/assets/76444716/0e8676c8-ab08-44ee-ab27-47b3a8c7fb56)
+![image](https://github.com/itsValyria/fix-the-flow-wireflow/assets/76444716/7d128592-9bed-4740-a9ea-7651d3713404)
+
+PS: De focus ring is hier oranje en hoort zwart te zijn, dit moet ik nog aanpassen. Hij was eerst wel zwart, maar toen magisch niet meer!
