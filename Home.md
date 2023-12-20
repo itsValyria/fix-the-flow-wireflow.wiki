@@ -56,3 +56,28 @@ Zie hier het eindresultaat:
 ![image](https://github.com/itsValyria/fix-the-flow-wireflow/assets/76444716/7d128592-9bed-4740-a9ea-7651d3713404)
 
 PS: De focus ring is hier oranje en hoort zwart te zijn, dit moet ik nog aanpassen. Hij was eerst wel zwart, maar toen magisch niet meer!
+
+# 📅 20-12-2023 | Feedforward, feedback & Zero State
+
+### Feedforward
+Wat gaat er gebeuren? Hoe bereik je dat?
+
+Als feedforward gebruik ik bijvoorbeeld de sterretjes die aangeven dat een veld verplicht is. Dit laat zien dat als je deze niet voldoet, je feedback kunt verwachten. Zie de foto hieronder als voorbeeld.
+
+![image](https://github.com/itsValyria/fix-the-flow-wireflow/assets/76444716/9c920462-a9bf-4df5-90dd-6a103c2c0f9d)
+
+### Feedback
+Wat is er gebeurd? Hoe ging dat?
+
+Als feedback heb ik in de contact form een error message en een rode border die laten zien dat je iets vergeten bent.
+
+![image](https://github.com/itsValyria/fix-the-flow-wireflow/assets/76444716/5a5aad73-329b-423a-8b67-df5d4ecfbe4e)
+
+Als je het formulier wel geheel invult, word je doorgestuurd naar een pagina die bevestigt dat je het goed hebt ingevuld en een bedankje geeft.
+
+![image](https://github.com/itsValyria/fix-the-flow-wireflow/assets/76444716/1bab3730-4b4f-47ca-9b51-729af2c00519)
+
+### Zero State
+Bij de Zero State heb ik gebruik gemaakt van de normale, rustige kleuren van de website. Er is nog niks ''gebeurd'' als het ware. De Zero State van het contactformulier ziet zo uit.
+
+![image](https://github.com/itsValyria/fix-the-flow-wireflow/assets/76444716/af6f5e7f-145d-402e-9229-7eb600a44871)
