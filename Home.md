@@ -79,6 +79,8 @@ Als je het formulier wel geheel invult, word je doorgestuurd naar een pagina die
 
 ![image](https://github.com/itsValyria/fix-the-flow-wireflow/assets/76444716/1bab3730-4b4f-47ca-9b51-729af2c00519)
 
+![image](https://github.com/itsValyria/fix-the-flow-wireflow/assets/76444716/b88e9497-f805-4750-8edc-3d290b224552)
+
 ### Zero State
 Bij de Zero State heb ik gebruik gemaakt van de normale, rustige kleuren van de website. Er is nog niks ''gebeurd'' als het ware. De Zero State van het contactformulier ziet zo uit.
 
